@@ -1,7 +1,0 @@
-{
-  "build": {
-    "context": "..",
-    "dockerfile": ".devcontainer/Dockerfile"
-  },
-  "postCreateCommand": "scripts/setup"
-}
