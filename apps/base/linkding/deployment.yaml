@@ -1,0 +1,21 @@
+# This file create the deployment for the Linkding application in the linkding namespace. It includes the necessary configurations and resources required for the deployment.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: linkding
+  namespace: linkding
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: linkding
+  template:
+    metadata:
+      labels:
+        app: linkding
+    spec:
+      containers:
+        - name: linkding
+          image: priyakanisal/linkding:1.47.0
+          ports:
+            - containerPort: 9090

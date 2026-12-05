@@ -1,0 +1,5 @@
+# This file create a namespace for the Linkding application called linkdling.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: linkding

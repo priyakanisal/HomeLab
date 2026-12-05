@@ -1,0 +1,6 @@
+# This kustomization.yaml file is used to deploy the Linkding application in a staging environment. It includes the necessary configurations and resources required for the deployment from ../base/linkeding in the linkedin namespace.
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: linkding
+resources:
+  - ../../base/linkding

@@ -1,0 +1,6 @@
+# This kustomization file uses the base configuration for the Linkding application. It defines the resources and configurations needed to deploy Linkding in a Kubernetes environment. The kustomization file allows for customization of the deployment by specifying overlays, patches, and other configurations as needed.
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - namespace.yaml
+  - deployment.yaml
