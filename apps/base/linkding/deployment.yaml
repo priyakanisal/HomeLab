@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
         - name: linkding
-          image: priyakanisal/linkding:1.47.0
+          image: sissbruecker/linkding:1.47.0
           ports:
             - containerPort: 9090
