@@ -30,7 +30,7 @@ spec:
                 - ALL
           volumemounts:
             - name: linkding-data
-              mountPath: /app/data
+              mountPath: /etc/linkding/data
       volumes:
         - name: linkding-data
           persistentVolumeClaim:
