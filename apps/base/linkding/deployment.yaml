@@ -28,7 +28,7 @@ spec:
             capabilities:
               drop:
                 - ALL
-          volumemounts:
+          volumeMounts:
             - name: linkding-data
               mountPath: /etc/linkding/data
       volumes:
