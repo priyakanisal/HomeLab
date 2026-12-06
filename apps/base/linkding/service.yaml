@@ -1,0 +1,14 @@
+# This linkding service is used to open linkding pods 9090 port.
+
+apiVersion: v1
+kind: Service
+metadata:
+  name: linkding
+  namespace: linkding
+spec:
+  selector:
+    app: linkding
+  ports:
+    - protocol: TCP
+      port: 9090
+  type: ClusterIP
