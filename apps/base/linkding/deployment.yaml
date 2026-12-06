@@ -15,9 +15,9 @@ spec:
         app: linkding
     spec:
       securityContext:
-        fsgroup: 33
+        fsGroup: 33
         runAsUser: 33
-        runasGroup: 33
+        runAsGroup: 33
       containers:
         - name: linkding
           image: sissbruecker/linkding:1.47.0
