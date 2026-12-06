@@ -1,0 +1,13 @@
+# Here it creates a PVC for the linkding application with the name of linkding-data-pvc
+
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: linkding-data-pvc
+  namespace: linkding
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 1Gi
