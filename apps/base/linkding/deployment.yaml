@@ -14,11 +14,20 @@ spec:
       labels:
         app: linkding
     spec:
+      securityContext:
+        fsgroup: 33
+        runAsUser: 33
+        runasGroup: 33
       containers:
         - name: linkding
           image: sissbruecker/linkding:1.47.0
           ports:
             - containerPort: 9090
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop:
+                - ALL
           volumemounts:
             - name: linkding-data
               mountPath: /app/data
