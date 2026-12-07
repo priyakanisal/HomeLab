@@ -3,3 +3,5 @@
 lazygit= "latest"
 flux2 = "latest"
 kubectl = "latest"
+sops = "latest"
+age = "latest"
