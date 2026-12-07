@@ -30,7 +30,7 @@ spec:
                 - ALL
           envFrom:
             - secretRef:
-                name: super_user_secret
+                name: super-user-secret
           volumeMounts:
             - name: linkding-data
               mountPath: /etc/linkding/data
