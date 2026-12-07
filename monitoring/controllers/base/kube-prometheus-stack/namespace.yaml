@@ -1,0 +1,6 @@
+# This is to create a namepace for monitoring resources
+
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: monitoring
