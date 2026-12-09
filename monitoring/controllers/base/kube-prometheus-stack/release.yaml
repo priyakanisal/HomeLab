@@ -32,8 +32,8 @@ spec:
         enabled: true
         ingressClassName: traefik
         hosts:
-          - lds.priyaka.com
+          - grafana.priyaka.com
         tls:
           - secretName: grafana-tls-secret
             hosts:
-              - lds.priyaka.com
+              - grafana.priyaka.com
